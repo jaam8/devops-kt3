@@ -10,7 +10,7 @@ describe('routes', () => {
     const res = await request(app).get('/');
 
     expect(res.status).toBe(200);
-    expect(res.text).toBe('KT3 App');
+    expect(res.text).toBe('Broken App');
   });
 
   test('GET /health returns {"status":"ok"}', async () => {
